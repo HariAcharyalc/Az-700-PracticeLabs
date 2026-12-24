@@ -1,0 +1,15 @@
+# Connection files and credentials
+*.rdp
+*.pem
+*.ppk
+*.pfx
+*.key
+.env
+
+# Terraform state can contain secrets (for later labs)
+*.tfstate
+*.tfstate.*
+
+# Operating system clutter
+.DS_Store
+Thumbs.db
