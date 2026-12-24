@@ -1,5 +1,5 @@
 # Lab 1: Hub and Spoke VNet Peering:
-![VNet Design](azureimages/Lab-1-Hub-and-Spoke-Peering.png)
+![VNet Design](../azureimages/Lab-1-Hub-and-Spoke-Peering.png)
 ## What I built:
 - Hub VNet 10.1.0.0/16 with subnet 10.1.1.0/24
 - Spoke VNet 10.2.0.0/16 with subnet 10.2.1.0/24
