@@ -1,1 +1,9 @@
 # Az-700-PracticeLabs
+Hands-on Azure Networking Labs I'm doing while preparing for Az-700.
+
+## Labs
+| # | Lab      | What I built|
+| --- | -------- | ---------------- |
+| 1 | Hub and Spoke Peering | Two Vnets, each with one subnet and a VM in each subnet, VNet Peering, and accessed VMs through one Azure Bastion |
+
+`
