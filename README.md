@@ -6,4 +6,3 @@ Hands-on Azure Networking Labs I'm doing while preparing for Az-700.
 | --- | -------- | ---------------- |
 | 1 | Hub and Spoke Peering | Two Vnets, each with one subnet and a VM in each subnet, VNet Peering, and accessed VMs through one Azure Bastion |
 | 2 | Network Security Group | Add Deny Rule to block RDP connection between VNets. |
-`
