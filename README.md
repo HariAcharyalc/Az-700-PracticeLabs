@@ -8,3 +8,4 @@ Hands-on Azure Networking Labs I'm doing while preparing for Az-700.
 | 2 | Network Security Group | Add Deny Rule to block RDP connection between VNets. |
 | 3 | Private DNS Zone | Add records and lookup the IP via name |
 | 4 | User Defined Route | Add a UDR that drops traffic directing to Spoke ( i.e. 10.2.1.0/24) |
+| 5 | NAT Gateway | Add a NAT Gateway to a VNet-Hub |
